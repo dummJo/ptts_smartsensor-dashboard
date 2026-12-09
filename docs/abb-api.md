@@ -155,7 +155,7 @@ GET /Signal/{id}/Data               → time-series data for a signal
    ABB_CLIENT_SECRET=your-secret-here
    ```
 
-2. Token refresh is needed every ~1 hour. The collector service handles this automatically.
+2. The planned collector must refresh the token before it expires (the example response shows 3,600 seconds). No collector is implemented in this repository yet.
 
 3. Test authentication:
    ```bash
